@@ -1,4 +1,4 @@
-## Welcome to the bounswe573-2022 wiki!
+## Git as a version control system.
 
 ***
 
